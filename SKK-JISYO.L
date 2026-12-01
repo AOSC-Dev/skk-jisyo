@@ -13,9 +13,9 @@
 ;; SKK Development Team <skk@ring.gr.jp>
 ;;
 ;; Maintainer: SKK Development Team <skk@ring.gr.jp>
-;; Version: $Id: SKK-JISYO.L,v 1.1831 2026/10/31 00:10:01 czkmt Exp $
+;; Version: $Id: SKK-JISYO.L,v 1.1835 2026/11/28 00:10:01 czkmt Exp $
 ;; Keywords: japanese
-;; Last Modified: $Date: 2026/10/31 00:10:01 $
+;; Last Modified: $Date: 2026/11/28 00:10:01 $
 ;;
 ;; This dictionary is free software; you can redistribute it and/or
 ;; modify it under the terms of the GNU General Public License as
